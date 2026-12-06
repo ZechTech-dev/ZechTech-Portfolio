@@ -30,4 +30,4 @@ On Vercel, import the repo and keep the defaults (build command `npm run build`,
   <img src="https://img.shields.io/badge/hosting-static-0A101A?style=for-the-badge" alt="Static hosting" />
   <img src="https://img.shields.io/badge/license-MIT-2EA44F?style=for-the-badge" alt="License" />
 </p>
->>>>>>> 4846544963dfd88f1e4d5c8859df74b6ad23c53c
+
