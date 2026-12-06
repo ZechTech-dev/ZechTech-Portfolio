@@ -20,17 +20,6 @@ It started as a static HTML prototype and is being rebuilt with React, Vite, and
 - Contact form that opens a pre-filled email
 - Fully responsive, from phones to wide desktops
 
-### Run it locally
-
-```bash
-git clone https://github.com/ZechTech-dev/ZechTech-dev-Portfolio.git
-cd ZechTech-dev-Portfolio
-npm install
-npm run dev
-```
-
-Open `http://localhost:5173`. To build for production, run `npm run build` and the site lands in `dist/`.
-
 ### Deploy
 
 On Vercel, import the repo and keep the defaults (build command `npm run build`, output directory `dist`). On GitHub Pages, set `base: '/ZechTech-dev-Portfolio/'` in `vite.config.js` and publish the `dist/` folder.
