@@ -18,7 +18,9 @@ git
 - Hero with an interactive thermostat dial and a frosted portrait
 - Project showcase with previews, a tech filter, and a page-flip case study book
 - Interactive tech stack grouped by backend, frontend, and workflow
-- 
+- Contact form that opens a pre-filled email
+- Fully responsive, from phones to wide desktops
+
 ### Deploy
 
 On Vercel, import the repo and keep the defaults (build command `npm run build`, output directory `dist`). On GitHub Pages, set `base: '/ZechTech-dev-Portfolio/'` in `vite.config.js` and publish the `dist/` folder.
