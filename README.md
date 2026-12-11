@@ -14,13 +14,11 @@ The source code of my personal portfolio website. The whole site is a little fre
 It started as a static HTML prototype and is being rebuilt with React, Vite, and Tailwind CSS. There is no backend, so it deploys for free on Vercel or GitHub Pages, and the contact form opens a pre-filled email instead of posting to a server.
 
 **What's inside**
-git s
+git
 - Hero with an interactive thermostat dial and a frosted portrait
 - Project showcase with previews, a tech filter, and a page-flip case study book
 - Interactive tech stack grouped by backend, frontend, and workflow
-- Contact form that opens a pre-filled email
-- Fully responsive, from phones to wide desktops
-
+- 
 ### Deploy
 
 On Vercel, import the repo and keep the defaults (build command `npm run build`, output directory `dist`). On GitHub Pages, set `base: '/ZechTech-dev-Portfolio/'` in `vite.config.js` and publish the `dist/` folder.
